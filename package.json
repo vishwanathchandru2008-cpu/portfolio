@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "Vishwanath Chandru Portfolio",
   "scripts": {
-    "build": "echo 'Static HTML build ready'"
+    "build": "node build.js"
   }
 }
